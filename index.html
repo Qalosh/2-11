@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop PWA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <h1>Кав’ярня «Ароматна»</h1>
+    </header>
+    <main>
+        <img src="coffee.jpg" alt="Кава" width="300">
+        <div id="menu-container"></div>
+        
+        <div class="controls">
+            <button onclick="alert('Додано в кошик!')">Швидке замовлення</button>
+            <button onclick="placeOrder()">Замовити офлайн (Sync)</button>
+            <button onclick="updateSW()">Перевірити оновлення</button>
+        </div>
+    </main>
+
+    <div id="offline" style="display:none;">⚠️ Офлайн-режим активний!</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
